@@ -32,6 +32,21 @@ I am passionate about combining **Business Analytics, Data Science and Technolog
 
 ---
 
+## 🧰 Technology Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,nodejs,html,css,tailwind,git,github,vscode" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tableau-Analytics-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Excel-Advanced-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge" />
+</p>
+
+---
+
 ## 🚀 Featured Projects
 
 ### 📊 Business Intelligence & Data Analytics

@@ -50,14 +50,18 @@ I am passionate about combining **Business Analytics, Data Science and Technolog
 
 ---
 
-## 📚 Currently Learning
+## 📚 ## 🚀 Currently Exploring & Advancing
 
-- Advanced SQL and Python
-- Machine Learning and Predictive Modelling
-- Business Intelligence and Data Storytelling
-- AI-powered Business Applications
-- End-to-End Data Analytics Solutions
-
+- Advanced SQL Optimization & Query Performance
+- Data Engineering & ETL/ELT Pipelines
+- Cloud Data Platforms – AWS, Azure & Snowflake
+- dbt & Apache Airflow for Data Transformation and Workflow Orchestration
+- Generative AI & Large Language Model (LLM) Applications
+- Retrieval-Augmented Generation (RAG) & AI Agents
+- MLOps & Machine Learning Model Deployment
+- Advanced Data Modelling & Analytics Architecture
+- Experimentation, A/B Testing & Causal Analytics
+- Real-Time Business Intelligence & Data Automation
 ---
 
 ## 🤝 Connect With Me
